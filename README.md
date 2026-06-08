@@ -1,1 +1,9 @@
-# LDP2026
+# Carrito de compras
+
+## Instrucciones de uso
+
+```
+from carrito
+```
+
+| Herramientas | Version
